@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-20 03:39:05",
+  "time": "2026-11-23 02:57:54",
   "domestic_vod": [
     {
       "name": "影视仓内置源",
@@ -9,12 +9,12 @@
     {
       "name": "饭太硬",
       "file": "vod/dom_2.json",
-      "usable_sites": 49
+      "usable_sites": 50
     },
     {
       "name": "王二小",
       "file": "vod/dom_3.json",
-      "usable_sites": 100
+      "usable_sites": 99
     },
     {
       "name": "俊哥",
@@ -24,7 +24,7 @@
     {
       "name": "二月红",
       "file": "vod/dom_5.json",
-      "usable_sites": 31
+      "usable_sites": 33
     }
   ],
   "oversea_vod": [
@@ -41,10 +41,10 @@
       "source": "二月红"
     },
     {
-      "name": "🍊┃在线┃外剧",
-      "key": "zxzj",
+      "name": "🐱韩迷┃外剧",
+      "key": "韩剧",
       "file": "vod/oversea_3.json",
-      "source": "ok线路"
+      "source": "饭太硬"
     },
     {
       "name": "🐾日本┃动漫",
