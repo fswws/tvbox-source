@@ -118,6 +118,8 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/146.m3u8#http://ott.watch/stream/E9
 荆门教育频道,http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
 荆门公共频道,http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
+宜昌综合,http://player.521fanli.cn/1691/hubei/yichangcjym3u8.php?id=yichangzh
+宜昌旅游生活,http://player.521fanli.cn/1691/hubei/yichangcjym3u8.php?id=yichanglysh
 
 广东频道,#genre#
 佛山公共,https://stream1.freetv.fun/fo-shan-gong-gong-1.ctv#https://stream1.freetv.fun/fo-shan-gong-gong-4.ctv#https://stream1.freetv.fun/fo-shan-gong-gong-18.ctv
