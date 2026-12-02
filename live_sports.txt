@@ -1,6 +1,6 @@
 体育频道,#genre#
 CCTV5体育,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009#http://home.amucn.net:8800/rtp/239.49.8.75:8000#http://107.150.60.122/live/cctv5hd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub#http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub#http://dms.yryyj.site:8188/udp/239.76.246.168:1234#https://api.olelive.com/dis/live/CCTV5HD/hls.m3u8#http://dms.yryyj.site:8188/udp/239.76.246.155:1234
-CCTV5+体育赛事,http://110.72.84.47:808/hls/14/index.m3u8#http://www.taoli.website:23234/rtp/239.3.1.130:8004#http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0#http://home.amucn.net:8800/rtp/239.49.8.18:9610#http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009#http://120.76.248.139/live/bfgd/4200000246.m3u8#http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0#http://107.150.60.122/live//cctv5p.m3u8
+CCTV5+体育赛事,http://www.taoli.website:23234/rtp/239.3.1.130:8004#http://home.amucn.net:8800/rtp/239.49.8.18:9610#http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009#http://120.76.248.139/live/bfgd/4200000246.m3u8#http://107.150.60.122/live//cctv5p.m3u8#https://api.olelive.com/dis/live/CCTV5PHD/hls.m3u8#https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p#http://39.135.138.58:18890/PLTV/88888888/224/3221225649/index.m3u8
 BTV6纪实,http://by4.nty.tv189.cn/tm-btvjishihd-4000k.m3u8
 CCTV-5+体育赛事,http://120.196.232.51:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226711/1.m3u8
 CCTV-5体育,http://120.196.232.31:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226731/1.m3u8
@@ -19,7 +19,7 @@ NewTV超级体育,http://39.135.138.58:18890/PLTV/88888888/224/3221225622/index.
 吉林篮球,http://stream1.jlntv.cn/lqpd/sd/live.m3u8
 咪咕体育,http://39.135.134.67/000000001000/3000000001000008379/index.m3u8
 咪咕体育4K,http://r.jdshipin.com/ln4xk
-天津体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5#http://168250.xyz:1111/rtp/239.5.1.3:5000#http://ak.cj022.com:10080/hls/6/index.m3u8
+天津体育,http://168250.xyz:1111/rtp/239.5.1.3:5000
 山东体育,http://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8#https://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8#https://stream1.freetv.fun/shan-dong-ti-yu-8.m3u8#https://stream1.freetv.fun/shan-dong-ti-yu-19.m3u8#https://stream1.freetv.fun/shan-dong-ti-yu-7.m3u8
 广东体育,http://167.88.62.43:64013/0.ts#http://116.199.5.58:8114/index.m3u8?3Fsv_chan_hls_se_idx=21&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8#http://gxdl-lhs.8866.org:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0#http://gxdl-lhs.8866.org:85/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0#https://php.17186.eu.org/gdtv/gdty.m3u8
 广州竞赛,http://aplay.gztv.com/sec/jingsai.m3u8
@@ -37,5 +37,4 @@ NewTV超级体育,http://39.135.138.58:18890/PLTV/88888888/224/3221225622/index.
 超级体育,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226232/1.m3u8
 辽宁体育,http://120.76.248.139/live/bfgd/4200000611.m3u8#http://42.176.185.28:9901/tsfile/live/1007_1.m3u8#http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
 陕西体育休闲,http://47.104.178.59:3566/956909356#http://stream.snrtv.com/sxtvs-7.m3u8#https://t.freetv.fun/live/shan-xi-ti-yu-xiu-xian-1.m3u8#https://t.freetv.fun/live/shan-xi-ti-yu-xiu-xian.m3u8#https://t.freetv.fun/live/ti-yu-xiu-xian.m3u8
-风云足球,http://192.151.150.154/live/fyzq.m3u8
-高尔夫网球,http://107.150.60.122/live/gefwq.m3u8#http://198.204.228.26/live/gefwq.m3u8#http://124.112.189.52:4022/rtp/238.1.79.58:4600
+高尔夫网球,http://107.150.60.122/live/gefwq.m3u8#http://198.204.228.26/live/gefwq.m3u8#http://124.112.240.242:4022/rtp/238.1.79.58:4600
