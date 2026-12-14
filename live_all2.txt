@@ -204,6 +204,7 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/146.m3u8#http://ott.watch/stream/E9
 句容影视频道,http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 句容党建频道,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
 靖江新闻综合,http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
+无锡新闻综合,http://m.m3u8.wifiwx.com:80/live/wifiwx-239.m3u8
 
 安徽频道,#genre#
 亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8#http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
