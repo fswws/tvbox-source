@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-17 02:40:09",
+  "time": "2026-12-20 01:17:26",
   "domestic_vod": [
     {
       "name": "影视仓内置源",
@@ -9,7 +9,7 @@
     {
       "name": "饭太硬",
       "file": "vod/dom_2.json",
-      "usable_sites": 50
+      "usable_sites": 49
     },
     {
       "name": "王二小",
