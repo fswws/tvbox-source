@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-23 02:44:12",
+  "time": "2026-12-26 02:31:08",
   "domestic_vod": [
     {
       "name": "影视仓内置源",
@@ -14,17 +14,17 @@
     {
       "name": "王二小",
       "file": "vod/dom_3.json",
-      "usable_sites": 98
-    },
-    {
-      "name": "俊哥",
-      "file": "vod/dom_4.json",
-      "usable_sites": 24
+      "usable_sites": 99
     },
     {
       "name": "二月红",
-      "file": "vod/dom_5.json",
+      "file": "vod/dom_4.json",
       "usable_sites": 34
+    },
+    {
+      "name": "潇洒",
+      "file": "vod/dom_5.json",
+      "usable_sites": 112
     }
   ],
   "oversea_vod": [
